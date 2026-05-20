@@ -1,0 +1,8 @@
+{
+  "name": "Expertlify: Global Competency Engine",
+  "description": "The world's leading professional verification platform. Standardizing competency across IT, Engineering, and Global Academic fields through rigorous assessment and recognized certification with Expertlify.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
